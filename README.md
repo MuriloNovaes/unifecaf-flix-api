@@ -140,10 +140,6 @@ O banco é populado com 10 filmes clássicos:
 - The Godfather
 - Avatar
 
-## 📄 Licença
 
-MIT
-
-## 👨‍💻 Autor
 
 Desenvolvido como trabalho acadêmico para UniFECAF.
